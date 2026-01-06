@@ -1,0 +1,8 @@
+# 忽略venv
+venv/
+
+# 忽略.DS_Store
+.DS_Store
+
+# 忽略.env
+.env
